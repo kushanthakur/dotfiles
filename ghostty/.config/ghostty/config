@@ -1,0 +1,45 @@
+font-family = JetBrainsMono Nerd Font
+font-size = 16
+font-thicken = true
+
+theme = iterm-default
+background = 000000
+background-opacity = 0.75
+
+# Shell integration
+shell-integration = detect
+shell-integration-features = cursor,sudo,title
+
+cursor-style = block
+mouse-hide-while-typing = true
+mouse-scroll-multiplier = 2
+
+window-padding-balance = true
+window-save-state = always
+window-theme = dark
+macos-titlebar-style = transparent
+window-colorspace = srgb
+quit-after-last-window-closed = true
+confirm-close-surface = false
+
+# Clipboard
+clipboard-read = allow
+clipboard-write = allow
+clipboard-paste-protection = false
+
+# Keymaps (leader-style)
+keybind = cmd+s>r=reload_config
+keybind = cmd+s>x=close_surface
+keybind = cmd+s>n=new_window
+
+# Tabs
+keybind = cmd+s>c=new_tab
+keybind = cmd+s>shift+l=next_tab
+keybind = cmd+s>shift+h=previous_tab
+
+# Splits
+keybind = cmd+s>\=new_split:right
+keybind = cmd+s>-=new_split:down
+keybind = cmd+s>z=toggle_split_zoom
+
+copy-on-select = clipboard

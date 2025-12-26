@@ -1,0 +1,7 @@
+.DS_Store
+**/.DS_Store
+
+# Neovim local-only
+nvim/.config/nvim/.neoconf.json
+nvim/.config/nvim/lazy-lock.json
+nvim/.config/nvim/lua/**/.luarc.json
